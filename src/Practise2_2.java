@@ -22,7 +22,7 @@ public class Practise2_2 {
        
     if (user2 != 0) {
         float div = user1 / user2;
-        System.out.println("La suma de los números es " + suma);
+        System.out.println("La suma de los números es pues esta " + suma);
         System.out.println("La resta de los números es " + resta);
         System.out.println("La multiplicación de los números es " + mult);
         System.out.println("La división de los números es " + div);
